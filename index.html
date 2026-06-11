@@ -1,1 +1,495 @@
-test
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex AI Worx — AI Receptionists That Never Sleep</title>
+  <meta name="description" content="Apex AI Worx delivers intelligent AI receptionists for businesses of every size. Never miss a call, a lead, or an appointment again." />
+  <meta property="og:title" content="Apex AI Worx — AI Receptionists That Never Sleep" />
+  <meta property="og:description" content="Intelligent AI receptionists for salons, law firms, medical practices, and enterprise teams." />
+  <meta property="og:url" content="https://www.apexaiworx.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">⬡</span>
+        <span class="logo-text">Apex<span class="logo-accent">AI</span>Worx</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#demo" class="btn btn-primary nav-cta">Book a Demo</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#demo" class="btn btn-primary">Book a Demo</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          AI-Powered &bull; Available 24/7 &bull; Zero Hold Times
+        </div>
+        <h1 class="hero-headline">
+          Your Front Desk,<br />
+          <span class="headline-accent">Reimagined.</span>
+        </h1>
+        <p class="hero-sub">
+          Apex AI Worx deploys intelligent AI receptionists that answer every call, qualify every lead, and book every appointment — for businesses of every size, around the clock.
+        </p>
+        <div class="hero-actions">
+          <a href="#demo" class="btn btn-primary btn-lg">Book a Demo</a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">See Pricing</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">99.9%</span><span class="stat-label">Uptime</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">&lt;1s</span><span class="stat-label">Answer Time</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">3×</span><span class="stat-label">More Leads Captured</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb-wrap">
+          <div class="ring ring-3"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-1"></div>
+          <div class="orb">
+            <div class="orb-inner">
+              <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M26 4C14 4 4 14 4 26s10 22 22 22 22-10 22-22S38 4 26 4z" fill="url(#og)" opacity="0.15"/>
+                <path d="M18 20c0-2.2 1.8-4 4-4h8c2.2 0 4 1.8 4 4v6c0 2.2-1.8 4-4 4h-2l-4 4v-4h-2c-2.2 0-4-1.8-4-4v-6z" fill="#4F8EF7"/>
+                <circle cx="22" cy="23" r="1.5" fill="white"/>
+                <circle cx="26" cy="23" r="1.5" fill="white"/>
+                <circle cx="30" cy="23" r="1.5" fill="white"/>
+                <defs>
+                  <radialGradient id="og" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#4F8EF7"/>
+                    <stop offset="100%" stop-color="#A78BFA"/>
+                  </radialGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <!-- Floating call card -->
+        <div class="float-card card-1">
+          <div class="fc-icon">📞</div>
+          <div class="fc-text">
+            <div class="fc-title">Incoming Call</div>
+            <div class="fc-sub">AI answered in 0.4s</div>
+          </div>
+          <div class="fc-status active">Live</div>
+        </div>
+        <div class="float-card card-2">
+          <div class="fc-icon">📅</div>
+          <div class="fc-text">
+            <div class="fc-title">Appointment Booked</div>
+            <div class="fc-sub">Sarah M. — Tomorrow 2PM</div>
+          </div>
+          <div class="fc-status success">✓</div>
+        </div>
+        <div class="float-card card-3">
+          <div class="fc-icon">⚡</div>
+          <div class="fc-text">
+            <div class="fc-title">Lead Qualified</div>
+            <div class="fc-sub">High intent — routed to sales</div>
+          </div>
+          <div class="fc-status warning">Hot</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGO BAR / SOCIAL PROOF -->
+  <section class="proof-bar">
+    <div class="container">
+      <p class="proof-label">Trusted by businesses across industries</p>
+      <div class="proof-logos">
+        <span class="proof-logo">Law Firms</span>
+        <span class="proof-dot">·</span>
+        <span class="proof-logo">Medical Practices</span>
+        <span class="proof-dot">·</span>
+        <span class="proof-logo">Real Estate</span>
+        <span class="proof-dot">·</span>
+        <span class="proof-logo">Salons & Spas</span>
+        <span class="proof-dot">·</span>
+        <span class="proof-logo">Contractors</span>
+        <span class="proof-dot">·</span>
+        <span class="proof-logo">Enterprise Teams</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">What We Deliver</p>
+        <h2 class="section-title">Everything a great receptionist does — <span class="accent">at infinite scale.</span></h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card feature-card--large">
+          <div class="feature-icon">🎙️</div>
+          <h3>Natural Voice Conversations</h3>
+          <p>Our AI speaks fluently, handles interruptions, answers FAQs, and adapts its tone to match your brand — indistinguishable from a trained human receptionist.</p>
+          <div class="feature-tag">Powered by LLM</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📅</div>
+          <h3>Instant Appointment Booking</h3>
+          <p>Syncs with your calendar in real time. Callers book, reschedule, or cancel without ever waiting on hold.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔀</div>
+          <h3>Smart Call Routing</h3>
+          <p>Qualifies intent, then routes urgent calls to the right person immediately — so your team only gets the calls that matter.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌙</div>
+          <h3>24 / 7 / 365 Coverage</h3>
+          <p>Holidays, nights, weekends — your AI receptionist never takes a day off, never calls in sick, never puts someone on hold.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Call Intelligence Dashboard</h3>
+          <p>Every call is transcribed, summarized, and scored. Know what your customers are asking before you pick up the phone.</p>
+        </div>
+        <div class="feature-card feature-card--large">
+          <div class="feature-icon">🔗</div>
+          <h3>Deep Integrations</h3>
+          <p>Connects with your existing CRM, scheduling software, and helpdesk tools. No rip-and-replace required.</p>
+          <div class="integration-pills">
+            <span>HubSpot</span>
+            <span>Salesforce</span>
+            <span>Google Calendar</span>
+            <span>Calendly</span>
+            <span>Zoho</span>
+            <span>+ more</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">The Process</p>
+        <h2 class="section-title">Live in <span class="accent">48 hours.</span> No IT team required.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>We Learn Your Business</h3>
+            <p>Onboarding call with your Apex team. We map your call flows, FAQs, scheduling rules, and routing logic.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>We Build Your AI Receptionist</h3>
+            <p>Custom-trained on your business. We configure the voice, personality, and integrations — you review and approve.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line"></div>
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>You Go Live</h3>
+            <p>We forward your number (or provision a new one). From that moment, every call is covered. You get a live dashboard from day one.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>We Continuously Improve</h3>
+            <p>Monthly reviews, call analytics, and model updates keep your AI sharper over time — included in every plan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">What Clients Say</p>
+        <h2 class="section-title">Results that <span class="accent">speak for themselves.</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"We stopped missing after-hours calls the first week. Our appointment bookings went up 40% in the first month alone."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">JM</div>
+            <div>
+              <div class="author-name">James M.</div>
+              <div class="author-role">Owner, Premier Dental Group</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Our intake team was drowning. Apex AI now handles 80% of our inbound calls — qualified, documented, and routed before we even pick up."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">SR</div>
+            <div>
+              <div class="author-name">Sandra R.</div>
+              <div class="author-role">Managing Partner, Ryder & Associates Law</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Set it up on a Tuesday, went live Thursday. The voice sounds genuinely professional. Clients have no idea it's AI."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">TK</div>
+            <div>
+              <div class="author-name">Trevor K.</div>
+              <div class="author-role">Broker, Keller Williams Metro</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Pricing</p>
+        <h2 class="section-title">Simple, transparent <span class="accent">plans.</span></h2>
+        <p class="section-sub">No setup fees. No per-minute surprises. Cancel anytime.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price"><span class="price-num">$297</span><span class="price-per">/mo</span></div>
+          <div class="plan-desc">Perfect for solo practices and small businesses.</div>
+          <ul class="plan-features">
+            <li>✓ Up to 500 calls/month</li>
+            <li>✓ Appointment booking</li>
+            <li>✓ Call transcripts & summaries</li>
+            <li>✓ 1 phone number</li>
+            <li>✓ Email & chat support</li>
+            <li class="muted">✗ CRM integrations</li>
+            <li class="muted">✗ Custom voice</li>
+          </ul>
+          <a href="#demo" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+
+        <div class="pricing-card pricing-card--featured">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-name">Professional</div>
+          <div class="plan-price"><span class="price-num">$697</span><span class="price-per">/mo</span></div>
+          <div class="plan-desc">Built for growing firms and multi-location businesses.</div>
+          <ul class="plan-features">
+            <li>✓ Up to 2,000 calls/month</li>
+            <li>✓ Appointment booking & reminders</li>
+            <li>✓ Call transcripts, summaries & scoring</li>
+            <li>✓ 3 phone numbers</li>
+            <li>✓ CRM integrations (HubSpot, Salesforce)</li>
+            <li>✓ Custom voice & personality</li>
+            <li>✓ Priority support</li>
+          </ul>
+          <a href="#demo" class="btn btn-primary btn-block">Get Started</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price"><span class="price-num">Custom</span></div>
+          <div class="plan-desc">For large teams, enterprise call volumes, and custom needs.</div>
+          <ul class="plan-features">
+            <li>✓ Unlimited calls</li>
+            <li>✓ Multiple departments & locations</li>
+            <li>✓ Advanced analytics & reporting</li>
+            <li>✓ Unlimited phone numbers</li>
+            <li>✓ All integrations + custom API</li>
+            <li>✓ Dedicated account manager</li>
+            <li>✓ SLA & compliance support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Contact Us</a>
+        </div>
+
+      </div>
+      <p class="pricing-note">* Pricing shown is indicative. Final pricing may vary based on call volume, integrations, and customization. Book a demo for an exact quote.</p>
+    </div>
+  </section>
+
+  <!-- DEMO CTA -->
+  <section class="demo-cta" id="demo">
+    <div class="container">
+      <div class="demo-inner">
+        <div class="demo-text">
+          <p class="eyebrow">Book a Demo</p>
+          <h2>See your AI receptionist <span class="accent">answer a live call.</span></h2>
+          <p>In a 30-minute demo, we'll show you exactly how Apex AI Worx works — and build a sample call flow for your business on the spot.</p>
+          <ul class="demo-bullets">
+            <li>🎯 Personalized to your industry</li>
+            <li>⚡ No commitment required</li>
+            <li>🗓️ Live within 48 hours of signing</li>
+          </ul>
+        </div>
+        <div class="demo-form-wrap">
+          <form class="demo-form" id="demoForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="demo-name">Full Name</label>
+                <input type="text" id="demo-name" name="name" placeholder="Jane Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="demo-biz">Business Name</label>
+                <input type="text" id="demo-biz" name="business" placeholder="Acme Legal Group" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="demo-email">Work Email</label>
+              <input type="email" id="demo-email" name="email" placeholder="jane@yourbusiness.com" required />
+            </div>
+            <div class="form-group">
+              <label for="demo-phone">Phone Number</label>
+              <input type="tel" id="demo-phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="demo-industry">Industry</label>
+              <select id="demo-industry" name="industry">
+                <option value="">Select your industry…</option>
+                <option>Law / Legal</option>
+                <option>Medical / Healthcare</option>
+                <option>Real Estate</option>
+                <option>Beauty / Salon / Spa</option>
+                <option>Home Services / Contractors</option>
+                <option>Financial Services</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Request My Demo →</button>
+            <p class="form-note">We'll reach out within 1 business day to confirm your time.</p>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <div class="success-icon">✓</div>
+            <h3>You're on the list!</h3>
+            <p>Expect an email from <strong>tony@apexaiworx.com</strong> within one business day to confirm your demo time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's talk about <span class="accent">your business.</span></h2>
+          <p>Not ready for a full demo? Send us a message and we'll get back to you within one business day.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="ci-icon">✉️</span>
+              <a href="mailto:tony@apexaiworx.com">tony@apexaiworx.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">🌐</span>
+              <a href="https://www.apexaiworx.com">www.apexaiworx.com</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c-name">Name</label>
+              <input type="text" id="c-name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" rows="5" placeholder="Tell us about your business and what you're looking for…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <div class="contact-success" id="contactSuccess" style="display:none;">
+            <p>✓ Message sent! We'll be in touch shortly.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark">⬡</span>
+            <span class="logo-text">Apex<span class="logo-accent">AI</span>Worx</span>
+          </a>
+          <p>Intelligent AI receptionists for businesses that refuse to miss a call.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#pricing">Pricing</a>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#contact">Contact</a>
+            <a href="mailto:tony@apexaiworx.com">Email Us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Get Started</h4>
+            <a href="#demo">Book a Demo</a>
+            <a href="#pricing">See Plans</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Apex AI Worx. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

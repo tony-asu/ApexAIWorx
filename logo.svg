@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F8EF7"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagon mark -->
+  <polygon points="28,10 46,10 55,25 46,40 28,40 19,25" fill="none" stroke="url(#g1)" stroke-width="2.5"/>
+  <circle cx="37" cy="25" r="6" fill="#4F8EF7" opacity="0.8"/>
+  <!-- Wordmark -->
+  <text x="66" y="33" font-family="'Syne', 'Arial Black', sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" letter-spacing="-0.5">Apex</text>
+  <text x="118" y="33" font-family="'Syne', 'Arial Black', sans-serif" font-weight="800" font-size="26" fill="#4F8EF7" letter-spacing="-0.5">AI</text>
+  <text x="148" y="33" font-family="'Syne', 'Arial Black', sans-serif" font-weight="800" font-size="26" fill="#FFFFFF" letter-spacing="-0.5">Worx</text>
+  <!-- Tagline -->
+  <text x="66" y="52" font-family="'Inter', Arial, sans-serif" font-weight="500" font-size="10.5" fill="#64748B" letter-spacing="1.5">AI RECEPTIONISTS · 24 / 7</text>
+</svg>
